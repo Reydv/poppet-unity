@@ -1,0 +1,10 @@
+<svg width="295" height="500" viewBox="0 0 295 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 223H250L295 61H99L50 223Z" fill="#D9D9D9"/>
+<path d="M295 61L99 61L50 23L246 23L295 61Z" fill="#D9D9D9"/>
+<path d="M50 223L99 60.5286L50.5 23L50 223Z" fill="#D9D9D9"/>
+<rect width="250" height="500" transform="matrix(1 0 0 -1 0 500)" fill="#D9D9D9"/>
+<rect width="200" height="200" transform="matrix(1 0 0 -1 25 466)" fill="#E7BE59"/>
+<path d="M25 234.5H225L270 72.5H74L25 234.5Z" fill="#E7BE59"/>
+<path d="M270 72.5L74 72.5L25 34.5L221 34.5L270 72.5Z" fill="#A08541"/>
+<path d="M25 234.5L74 72.0286L25.5 34.5L25 234.5Z" fill="#A08541"/>
+</svg>
